@@ -1,0 +1,5 @@
+<Project>
+	<PropertyGroup>
+		<Copyright>$(_ProjectCopyright)</Copyright>
+	</PropertyGroup>
+</Project>
